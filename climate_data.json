@@ -315,11 +315,11 @@
     "annual": [
       {
         "year": 1880,
-        "value": -0.18
+        "value": -0.17
       },
       {
         "year": 1885,
-        "value": -0.33
+        "value": -0.34
       },
       {
         "year": 1890,
@@ -331,7 +331,7 @@
       },
       {
         "year": 1900,
-        "value": -0.08
+        "value": -0.09
       },
       {
         "year": 1905,
@@ -379,7 +379,7 @@
       },
       {
         "year": 1960,
-        "value": -0.03
+        "value": -0.02
       },
       {
         "year": 1965,
@@ -407,7 +407,7 @@
       },
       {
         "year": 1995,
-        "value": 0.44
+        "value": 0.45
       },
       {
         "year": 2000,
@@ -419,7 +419,7 @@
       },
       {
         "year": 2010,
-        "value": 0.72
+        "value": 0.73
       },
       {
         "year": 2015,
@@ -439,7 +439,7 @@
       "value": 1.19
     }
   },
-  "last_updated": "December 09, 2026 (15:01 UTC)",
+  "last_updated": "December 09, 2026 (16:01 UTC)",
   "ice": {
     "source": "global-warming.org — GLOBAL sea ice extent, annual mean (NSIDC unavailable)",
     "detail": "NSIDC monthly FAILED: HTTP Error 404: Not Found; NSIDC daily FAILED: HTTP Error 404: Not Found; global-warming.org OK (latest 2025)",
@@ -628,8 +628,8 @@
     ],
     "latest": {
       "year": 2026,
-      "month": 10,
-      "value": 23.03
+      "month": 11,
+      "value": 23.49
     }
   }
 }
