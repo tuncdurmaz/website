@@ -1,9 +1,9 @@
 {
-  "last_updated": "December 10, 2026 (10:01 UTC)",
+  "last_updated": "December 10, 2026 (11:01 UTC)",
   "prices": [
     {
       "name": "EU ETS",
-      "price": 85.61,
+      "price": 85.66,
       "color": "#38bdf8"
     },
     {
@@ -32,5 +32,5 @@
       "color": "#c084fc"
     }
   ],
-  "exchange_rate": "1 EUR = 1.0868 USD"
+  "exchange_rate": "1 EUR = 1.0875 USD"
 }
