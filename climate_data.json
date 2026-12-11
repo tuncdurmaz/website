@@ -439,7 +439,7 @@
       "value": 1.19
     }
   },
-  "last_updated": "December 11, 2026 (19:01 UTC)",
+  "last_updated": "December 11, 2026 (20:01 UTC)",
   "ice": {
     "source": "global-warming.org — GLOBAL sea ice extent, annual mean (NSIDC unavailable)",
     "detail": "NSIDC monthly FAILED: HTTP Error 500: Internal Server Error; NSIDC daily FAILED: HTTP Error 500: Internal Server Error; global-warming.org OK (latest 2025)",
